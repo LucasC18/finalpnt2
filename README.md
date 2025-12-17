@@ -1,38 +1,33 @@
-# Proyecto-Vue-CLI
+# Conversor de Distancia - Vue 3 + Pinia
 
-This template should help get you started developing with Vue 3 in Vite.
+Aplicación frontend desarrollada con Vue 3 que permite convertir una distancia ingresada en kilómetros (km) a metros (m) y millas (mi).
 
-## Recommended IDE Setup
+## Funcionalidad
+- Ingreso de una distancia en kilómetros.
+- Conversión automática y reactiva a:
+  - Metros (con dos decimales).
+  - Millas (con cuatro decimales).
+- Cambio dinámico de color según el valor ingresado.
+- Permite valores negativos.
+- Sin uso de botones para el cálculo.
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+## Tecnologías utilizadas
+- Vue 3 (Vue CLI)
+- Pinia (estado global)
+- JavaScript
+- HTML
+- CSS
+- Bootstrap
 
-## Recommended Browser Setup
+## Estado global
+El estado global se maneja con Pinia:
+- El valor de kilómetros se guarda en el state.
+- Las conversiones se realizan mediante getters.
+- La modificación del estado se realiza únicamente mediante actions.
+- La vista solo consume la información del store.
 
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd) 
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
+## Ejecución del proyecto
 
-## Customize configuration
-
-See [Vite Configuration Reference](https://vite.dev/config/).
-
-## Project Setup
-
-```sh
+Instalar dependencias:
+```bash
 npm install
-```
-
-### Compile and Hot-Reload for Development
-
-```sh
-npm run dev
-```
-
-### Compile and Minify for Production
-
-```sh
-npm run build
-```
